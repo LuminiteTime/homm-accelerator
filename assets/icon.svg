@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <defs>
+    <linearGradient id="gold" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f7dc92"/><stop offset="1" stop-color="#b9772c"/></linearGradient>
+    <linearGradient id="night" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#27406f"/><stop offset="1" stop-color="#0c1428"/></linearGradient>
+  </defs>
+  <path d="M64 6 114 35v58L64 122 14 93V35z" fill="url(#night)" stroke="url(#gold)" stroke-width="7" stroke-linejoin="round"/>
+  <path d="M73 24 40 70h20l-7 34 35-48H67z" fill="url(#gold)"/>
+</svg>

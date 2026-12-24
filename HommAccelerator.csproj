@@ -1,0 +1,17 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net6.0</TargetFramework>
+    <EnableDefaultCompileItems>false</EnableDefaultCompileItems>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+    <LangVersion>latest</LangVersion>
+    <DebugType>none</DebugType>
+    <CheckEolTargetFramework>false</CheckEolTargetFramework>
+    <!-- GAME_DIR: the game folder where install.sh has put BepInEx and the game has started at least once. -->
+    <AssemblySearchPaths>$(GAME_DIR)/BepInEx/core;$(GAME_DIR)/BepInEx/interop;$(AssemblySearchPaths)</AssemblySearchPaths>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="src/**/*.cs" />
+    <Reference Include="BepInEx.Core;BepInEx.Unity.IL2CPP;Il2CppInterop.Runtime;Il2CppInterop.Common;Il2Cppmscorlib;MonoMod.RuntimeDetour;MonoMod.Utils" Private="false" />
+    <Reference Include="UnityEngine.CoreModule;UnityEngine.IMGUIModule;UnityEngine.TextRenderingModule" Private="false" />
+  </ItemGroup>
+</Project>
